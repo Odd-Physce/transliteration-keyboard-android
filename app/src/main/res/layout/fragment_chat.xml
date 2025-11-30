@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/chatRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/tk_bg"
+    android:padding="16dp">
+
+    <!-- Backend status banner -->
+    <TextView
+        android:id="@+id/textChatBackendStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/tk_error"
+        android:text="Backend offline. Check if FastAPI server is running."
+        android:textColor="@android:color/black"
+        android:textSize="13sp"
+        android:padding="8dp"
+        android:visibility="gone"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Card containing chat -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:background="@drawable/bg_section">
+
+        <TextView
+            android:id="@+id/textChatTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TransKey Assistant"
+            android:textColor="@color/tk_text_primary"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/textChatSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ask about languages, transliteration, or how TransKey works."
+            android:textColor="@color/tk_text_secondary"
+            android:textSize="13sp"
+            android:layout_marginBottom="8dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerChat"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:overScrollMode="never"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/textChatError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/tk_error"
+            android:textSize="13sp"
+            android:visibility="gone"
+            android:layout_marginBottom="4dp" />
+
+        <ProgressBar
+            android:id="@+id/chatProgress"
+            style="?android:attr/progressBarStyleSmall"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:visibility="gone"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Input row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <EditText
+                android:id="@+id/editChatInput"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:hint="Ask something..."
+                android:textColor="@color/tk_text_primary"
+                android:textColorHint="@color/tk_text_secondary"
+                android:background="@android:color/transparent"
+                android:maxLines="4"
+                android:inputType="textMultiLine" />
+
+            <Space
+                android:layout_width="8dp"
+                android:layout_height="1dp" />
+
+            <Button
+                android:id="@+id/buttonSend"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Send"
+                android:textAllCaps="false"
+                android:textSize="14sp"
+                android:backgroundTint="@color/tk_primary"
+                android:textColor="@android:color/white" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

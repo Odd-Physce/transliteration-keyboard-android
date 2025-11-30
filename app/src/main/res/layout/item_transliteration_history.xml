@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="10dp"
+    android:layout_margin="4dp"
+    android:background="#1F2933"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground">
+
+    <TextView
+        android:id="@+id/textHistoryInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="nenu Hyderabad ki vasthunna"
+        android:textSize="12sp"
+        android:textColor="#999999" />
+
+    <TextView
+        android:id="@+id/textHistoryOutput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="నేను హైదరాబాద్ కి వస్తున్నా"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:paddingTop="2dp"
+        android:paddingBottom="2dp" />
+
+    <TextView
+        android:id="@+id/textHistoryMeta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="te · native"
+        android:textSize="11sp"
+        android:textColor="#BBBBBB" />
+
+</LinearLayout>

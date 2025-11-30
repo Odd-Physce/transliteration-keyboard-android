@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- App-wide theme -->
+    <style name="Theme.TransKeyAndroid" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <!-- Window background -->
+        <item name="android:windowBackground">@color/tk_bg</item>
+
+        <!-- Default text colors -->
+        <item name="android:textColorPrimary">@color/tk_text_primary</item>
+        <item name="android:textColorSecondary">@color/tk_text_secondary</item>
+
+        <!-- Default button style -->
+        <item name="android:buttonStyle">@style/Widget.TransKey.Button.Primary</item>
+
+        <!-- Toolbar / statusbar (just in case later) -->
+        <item name="android:statusBarColor">@color/tk_surface</item>
+        <item name="android:navigationBarColor">@color/tk_surface</item>
+    </style>
+
+    <!-- Primary filled button -->
+    <style name="Widget.TransKey.Button.Primary" parent="Widget.AppCompat.Button">
+        <item name="android:background">@drawable/bg_button_primary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:paddingLeft">16dp</item>
+        <item name="android:paddingRight">16dp</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <!-- Secondary subtle button (for mic / TTS etc.) -->
+    <style name="Widget.TransKey.Button.Secondary" parent="Widget.AppCompat.Button">
+        <item name="android:background">@drawable/bg_button_secondary</item>
+        <item name="android:textColor">@color/tk_text_primary</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:paddingLeft">14dp</item>
+        <item name="android:paddingRight">14dp</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+</resources>
